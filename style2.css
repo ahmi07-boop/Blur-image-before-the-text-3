@@ -1,0 +1,49 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Background image */
+.glass-hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://png.pngtree.com/png-vector/20250301/ourmid/pngtree-pakistan-flag-images-waving-national-clipart-illustration-png-image_15678984.png") 
+              center/cover no-repeat;
+}
+
+/* Glassmorphism text box */
+.glass-content {
+  background: rgba(255, 255, 255, 0.2);   /* semi-transparent */
+  backdrop-filter: blur(12px);            /* actual blur effect */
+  -webkit-backdrop-filter: blur(12px);    /* Safari support */
+  border-radius: 16px;
+  padding: 2rem 3rem;
+  text-align: center;
+  color: #fff;
+  max-width: 600px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-content h1 {
+  margin: 0 0 1rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  color: #111;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.btn:hover {
+  background: rgba(255, 255, 255, 1);
+}
